@@ -1,4 +1,4 @@
-# OIBSIP_Python_Task1 – AI Assistant
+# AI Assistant
 
 ## 🎯 Objective
 The goal of this project is to build a simple **AI Voice/Text Assistant** using Python.  
@@ -29,4 +29,5 @@ OIBSIP_Python_Task1/
 │── requirements.txt # Required libraries
 │── .gitignore # Ignored files/folders
 │── .env # Environment variables 
+
 └── vosk-model-small-en-us-0.15/ # Speech recognition model (not included in repo)
